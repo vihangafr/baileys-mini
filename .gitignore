@@ -1,0 +1,19 @@
+node_modules
+dist
+meta.json
+*.tgz
+session
+session.db
+*.db
+*.db-wal
+*.db-shm
+.env
+auth.json
+auth.json.tmp
+
+# docs site build and artifacts (kept out of the repo)
+docs/
+docs-src/
+tools/
+screenshots/
+baileys-mini-docs.zip
